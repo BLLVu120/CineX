@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CineX.API/CineX.API.csproj" />
+    <Project Path="src/CineX.Application/CineX.Application.csproj" />
+    <Project Path="src/CineX.Domain/CineX.Domain.csproj" />
+    <Project Path="src/CineX.Infrastructure/CineX.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CineX.Tests/CineX.Tests.csproj" />
+  </Folder>
+</Solution>

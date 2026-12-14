@@ -1,0 +1,22 @@
+import { lazy } from 'react';
+
+export const HomePage = lazy(() => import('@/pages/home/HomePage'));
+export const MoviesPage = lazy(() => import('@/pages/movies/MoviesPage'));
+export const MovieDetailPage = lazy(() => import('@/pages/movies/MovieDetailPage'));
+export const LoginPage = lazy(() => import('@/pages/auth/LoginPage'));
+export const RegisterPage = lazy(() => import('@/pages/auth/RegisterPage'));
+export const BookingPage = lazy(() => import('@/pages/booking/BookingPage'));
+export const PaymentResultPage = lazy(() => import('@/pages/booking/PaymentResultPage'));
+export const MyTicketsPage = lazy(() => import('@/pages/tickets/MyTicketsPage'));
+export const TicketDetailPage = lazy(() => import('@/pages/tickets/TicketDetailPage'));
+export const ProfilePage = lazy(() => import('@/pages/profile/ProfilePage'));
+export const DashboardPage = lazy(() => import('@/pages/dashboard/DashboardPage'));
+export const AdminUsersPage = lazy(() => import('@/pages/admin-users/AdminUsersPage'));
+export const AdminMoviesPage = lazy(() => import('@/pages/admin-movies/AdminMoviesPage'));
+export const CinemasPage = lazy(() => import('@/pages/manage-cinemas/CinemasPage'));
+export const ShowtimesPage = lazy(() => import('@/pages/manage-showtimes/ShowtimesPage'));
+export const FoodsPage = lazy(() => import('@/pages/manage-foods/FoodsPage'));
+export const DiscountsPage = lazy(() => import('@/pages/manage-discounts/DiscountsPage'));
+export const CheckInPage = lazy(() => import('@/pages/staff/CheckInPage'));
+export const ForbiddenPage = lazy(() => import('@/pages/errors/ForbiddenPage'));
+export const NotFoundPage = lazy(() => import('@/pages/errors/NotFoundPage'));

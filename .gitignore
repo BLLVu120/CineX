@@ -1,0 +1,25 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+TestResults/
+appsettings.*.local.json
+secrets.json
+
+# Node / Vite
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.local
+
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+*.log

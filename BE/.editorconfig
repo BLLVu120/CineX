@@ -1,0 +1,19 @@
+# Quy ước format cho BE (IDE và `dotnet format` đều đọc file này).
+# Kiểm tra: dotnet format whitespace CineX.slnx --verify-no-changes
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+[*.{json,csproj,props,targets,slnx,xml}]
+indent_size = 2
+
+[*.cs]
+# Cho phép viết gọn nhiều thành viên trên một dòng, vd `new { s.Id, s.Date }`.
+csharp_new_line_before_members_in_anonymous_types = false
+csharp_new_line_before_members_in_object_initializers = false

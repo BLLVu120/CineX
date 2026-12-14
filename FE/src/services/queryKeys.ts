@@ -1,0 +1,41 @@
+import type { AdminMovieQuery, AdminUserQuery, CheckoutRequest, MovieQuery } from '@/models/types';
+
+/** Key cho useQuery; key không có tham số cuối (vd `allMovies`, `room`) dùng làm tiền tố khi invalidate. */
+export const queryKeys = {
+  me: ['auth', 'me'] as const,
+  profile: ['profile'] as const,
+  allMovies: ['movies'] as const,
+  home: ['movies', 'home'] as const,
+  categories: ['categories'] as const,
+  movies: (q: MovieQuery) => ['movies', 'list', q] as const,
+  movie: (id: number) => ['movies', id] as const,
+  movieShowtimes: (id: number) => ['movies', id, 'showtimes'] as const,
+  movieReviews: (id: number) => ['movies', id, 'reviews'] as const,
+  /** Đánh giá theo người xem (mỗi tài khoản thấy trạng thái đánh giá của mình). */
+  movieReviewsFor: (id: number, viewerId: number) => ['movies', id, 'reviews', viewerId] as const,
+  seatMap: (showtimeId: number) => ['seat-map', showtimeId] as const,
+  foods: ['foods'] as const,
+  availableDiscounts: ['discounts', 'available'] as const,
+  myBookings: ['bookings', 'me'] as const,
+  booking: (id: number) => ['bookings', id] as const,
+  quote: (request: CheckoutRequest) => ['quote', request] as const,
+  paymentResult: (search: string) => ['payment-result', search] as const,
+  allAdminUsers: ['admin', 'users'] as const,
+  adminUsers: (q: AdminUserQuery) => ['admin', 'users', q] as const,
+  allAdminMovies: ['admin', 'movies'] as const,
+  adminMovies: (q: AdminMovieQuery) => ['admin', 'movies', q] as const,
+  dashboard: (months: number) => ['reports', 'dashboard', months] as const,
+  manage: ['manage'] as const,
+  cinemas: ['manage', 'cinemas'] as const,
+  rooms: ['manage', 'rooms'] as const,
+  cinemaRooms: (cinemaId: number) => ['manage', 'cinemas', cinemaId, 'rooms'] as const,
+  room: (roomId: number) => ['manage', 'rooms', roomId] as const,
+  roomLayout: (roomId: number) => ['manage', 'rooms', roomId, 'layout'] as const,
+  movieOptions: ['manage', 'movie-options'] as const,
+  roomWeek: (roomId: number, weekStart: string) =>
+    ['manage', 'rooms', roomId, 'week', weekStart] as const,
+  manageFoods: ['manage', 'foods'] as const,
+  discounts: ['manage', 'discounts'] as const,
+  staffToday: ['staff', 'today'] as const,
+  ticket: (code: string) => ['staff', 'ticket', code] as const,
+};
